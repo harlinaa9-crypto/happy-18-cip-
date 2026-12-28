@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="theme-color" content="#fff2f7" />
+  <meta name="description" content="Ada kiriman spesial untuk Acipa!" />
+  <title>Kiriman Spesial untuk Acipa ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="isi.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <audio id="bgMusic" src="musik.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Nyalakan atau matikan musik" title="Musik">♫ <span id="musicLabel">Musik mati</span></button>
+  <div class="sky-decor" aria-hidden="true"><span>✦</span><span>✧</span><span>♡</span><span>✦</span><span>✧</span></div>
+
+  <main>
+    <section class="screen cover-screen active" id="coverScreen">
+      <div class="cover-card">
+        <div class="eyebrow"><span>✿</span> ada sesuatu buat kamu <span>✿</span></div>
+        <h1>Ada kiriman spesial<br><em>buat Acipa!</em></h1>
+        <p class="subcopy">Satu paket kecil berisi banyak doa baik.<br>Disiapkan khusus untuk hari istimewamu ♡</p>
+        <div class="big-envelope-wrap" aria-hidden="true">
+          <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">♡</div>
+          <div class="big-envelope" id="bigEnvelope">
+            <div class="env-back"></div><div class="env-letter"><span>Untuk Acipa</span><b>♡</b></div>
+            <div class="env-front-left"></div><div class="env-front-right"></div><div class="env-front-bottom"></div>
+            <div class="env-flap"></div><div class="seal">♡</div>
+          </div>
+        </div>
+        <button class="primary-btn" id="openGiftBtn">Buka Kado <span>↗</span></button>
+        <div class="tiny-note">dibuka dengan senyuman, ya!</div>
+      </div>
+      <div class="bottom-cloud cloud-a"></div><div class="bottom-cloud cloud-b"></div>
+    </section>
+
+    <section class="screen garden-screen" id="gardenScreen" aria-label="Bunga untuk Acipa">
+      <div class="garden-message"><span class="eyebrow">sedikit kejutan dulu...</span><h2>Untuk hari yang<br><em>secerah kamu.</em></h2><p>Tumbuh satu per satu, seperti harapan baik untukmu.</p></div>
+      <div class="garden" id="garden" aria-hidden="true">
+        <div class="lily lily-one"><div class="stem"></div><div class="leaf leaf-left"></div><div class="leaf leaf-right"></div><div class="flower"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div></div>
+        <div class="lily lily-two"><div class="stem"></div><div class="leaf leaf-left"></div><div class="leaf leaf-right"></div><div class="flower"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div></div>
+        <div class="lily lily-three"><div class="stem"></div><div class="leaf leaf-left"></div><div class="leaf leaf-right"></div><div class="flower"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div></div>
+        <div class="lily lily-four"><div class="stem"></div><div class="leaf leaf-left"></div><div class="leaf leaf-right"></div><div class="flower"><i></i><i></i><i></i><i></i><i></i><i></i><b></b></div></div>
+      </div>
+      <div class="butterfly butterfly-one">🦋</div><div class="butterfly butterfly-two">🦋</div>
+      <div class="garden-hint">bunga-bunga kecil untuk hari spesialmu ♡</div>
+    </section>
+
+    <section class="screen letters-screen" id="lettersScreen">
+      <div class="section-heading">
+        <span class="eyebrow">a little bundle of wishes</span>
+        <h2>Selamat ulang tahun,<br><em>Acipa!</em> 🎂</h2>
+        <p>Ada lima amplop kecil yang bisa kamu buka.<br>Masing-masing punya pesan khusus buat kamu.</p>
+      </div>
+      <div class="progress-wrap"><div class="progress-label"><span>Amplop yang sudah dibuka</span><b id="progressText">0/5</b></div><div class="progress-track"><div id="progressBar"></div></div></div>
+      <div class="envelope-grid" id="envelopeGrid"></div>
+      <div class="last-gift-area" id="lastGiftArea" hidden>
+        <div class="mini-stars">✦ ✧ ♡ ✦</div>
+        <p>Semua pesan sudah kamu temukan. Tapi… masih ada satu kejutan lagi!</p>
+        <button class="primary-btn" id="lastGiftBtn">Ada satu lagi... <span>♡</span></button>
+      </div>
+    </section>
+
+    <section class="screen cake-screen" id="cakeScreen">
+      <div class="section-heading cake-heading">
+        <span class="eyebrow">make a wish, Acipa!</span>
+        <h2>Saatnya tiup<br><em>lilin ulang tahun!</em></h2>
+        <p>Ketuk setiap api lilin satu per satu sampai semuanya padam.</p>
+      </div>
+      <div class="cake-scene">
+        <div class="cake-spark spark-a">✧</div><div class="cake-spark spark-b">✦</div>
+        <div class="candles" id="candles">
+          <button class="candle" aria-label="Tiup lilin 1"><span class="flame"></span><span class="wick"></span><span class="candle-body pink"></span></button>
+          <button class="candle" aria-label="Tiup lilin 2"><span class="flame"></span><span class="wick"></span><span class="candle-body yellow"></span></button>
+          <button class="candle" aria-label="Tiup lilin 3"><span class="flame"></span><span class="wick"></span><span class="candle-body blue"></span></button>
+          <button class="candle" aria-label="Tiup lilin 4"><span class="flame"></span><span class="wick"></span><span class="candle-body purple"></span></button>
+          <button class="candle" aria-label="Tiup lilin 5"><span class="flame"></span><span class="wick"></span><span class="candle-body pink"></span></button>
+        </div>
+        <div class="cake-top"><span class="icing-drip"></span><span class="cake-heart">♡</span></div>
+        <div class="cake-layer layer-top"></div><div class="cake-layer layer-bottom"></div><div class="cake-plate"></div>
+      </div>
+      <div class="candle-count" id="candleCount">5 lilin masih menyala</div>
+      <div class="closing-card" id="closingCard" hidden>
+        <div class="closing-icon">🎉</div>
+        <span class="eyebrow">a final little note</span>
+        <h2 id="closingTitle">One More Wish for You</h2>
+        <p id="closingMessage"></p>
+        <div class="closing-sign">dibuat dengan sayang ♡</div>
+        <button class="primary-btn restart-btn" id="restartBtn">Ulangi dari awal <span>↻</span></button>
+      </div>
+    </section>
+  </main>
+
+  <div class="message-modal" id="messageModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <article class="message-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" id="closeModal" aria-label="Tutup pesan">×</button>
+      <div class="modal-stamp">♡</div><span class="eyebrow">a note just for you</span>
+      <h2 id="modalTitle"></h2><p id="modalMessage"></p>
+      <div class="modal-footer">dari seseorang yang sayang kamu ♡</div>
+      <button class="secondary-btn" id="doneModal">Simpan pesannya ♡</button>
+    </article>
+  </div>
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+</body>
+</html>
